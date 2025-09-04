@@ -1,0 +1,130 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+h3{
+    color: rgb(0, 0, 0);
+
+}
+h1{
+    color:#b92b27;
+
+}
+#login{
+    background:floralwhite;
+
+}
+#signup{
+    background:#b92b27;
+    color: white;
+}
+.follow{
+    color:white;
+    background: rgb(168, 164, 44);
+    
+
+}.upvote{
+    color: rgb(222, 226, 224);
+    background: green;
+}
+.answer{
+    color: rgb(230, 226, 220);
+    background: #ad7711;
+}
+
+/* decdndent selector , child  parent role*/
+.post a{
+    color:  purple;
+    background: light yellow;
+
+}
+nav ul li a{
+    /*nav a   likh skte    */
+    color:pink;
+
+}
+
+/*adjecent sibling(+)same lavel pr h naki not child parent) combinator   ex. p+h3 */
+
+p+h3{
+    text-decoration: underline;
+}
+.upvote + .answer{
+    background: lightblue;
+    color: blanchedalmond;
+}
+/*child combinator(>)*/
+div > input{
+    background: salmon;
+}
+
+/*attribute Selecto  search others in mdn*/
+
+input[type="text"]{
+    color: red;
+}
+
+input[type="text"]{
+    color: #45b41c;
+}
+
+input[type]{
+    background: ghostwhite;
+}
+
+/* pseudo class "a keyword to a selector that specifies a special state of the selected element(s)" */
+/* 1. hover , 2. active , 3.checked,4. nth-of-type */
+
+button:hover{
+    background: #000;
+    color: antiquewhite;
+}
+
+h3:hover{
+    text-decoration: none;
+}
+
+button:active{
+    background: hotpink;
+    color: #000;
+}
+
+p:active{
+font-weight: bold;
+color: green;
+}
+
+input[type="radio"]:checked +label{
+    color: red;
+    font-weight: bold;
+}
+
+.post:nth-of-type(2n){
+    background: #777075;
+}
+
+/* pseudo elements(a keyword added to a selector that lets you style a specific part of the selected element(s) )   */
+/* 1. :: first-letter,  2. ::line 3. ::selection */
+
+h1::first-letter{
+    color: #000;
+
+}
+p::first-line{
+    color: red;
+}
+p::selection{
+    background: yellow;
+}
+
+/*what is cascade in css */
+/*the css cascade algorithm's job is to css declarations in order to determine the correct valvesfor css properties*/
+
+/* selector specificity*/
+/* specificity is an algorthm that calculates the weight that is applied to a given css declaration*/
+/* 1. id , 2.class , attribute , pseudo-class , 3.element, pseudo-element*/
+
+
+
+
+
+

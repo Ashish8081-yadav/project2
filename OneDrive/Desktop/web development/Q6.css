@@ -1,0 +1,44 @@
+#container{
+    width: 400px;
+    height: 400px;
+    background: #cb9090;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+
+}
+
+.A{
+    width: 100px;
+    height: 100px;
+    background: grey;
+    border:10px solid rgb(6, 0, 0) ;
+    border-radius: 10px;
+    font-size: 50px;
+    text-align:  center;
+    box-shadow: 2px 2px 5px green;
+   
+}
+
+#navbar{
+    height: 50px;
+    width: 900px;
+    background: pink;
+    border: 2px solid lightseagreen;
+    display: flex;
+    justify-content: flex-start;
+  align-content: center;
+
+}
+.option{
+    height: 50px;
+    width: 80px;
+    border-radius: 10px;
+    margin-left: 5px;
+    font: 24px;
+    line-height: 50px;
+}
+
